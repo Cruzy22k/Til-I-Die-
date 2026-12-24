@@ -1,1 +1,16 @@
-{ "name": "tilidie", "version-string": "0.1.0", "dependencies": ["sdl3"] }
+{
+  "name": "tilidie",
+  "version-string": "0.1.0",
+  "dependencies": [
+    {
+      "name": "sdl3",
+      "features": [
+        "vulkan"
+      ]
+    },
+    "cgltf",
+    "vk-bootstrap",
+    "nlohmann-json",
+    "stb"
+  ]
+}

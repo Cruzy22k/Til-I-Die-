@@ -1,0 +1,49 @@
+{
+  "rooms": [
+    { "name": "safe_room", "x": 0, "z": 0, "width": 8, "depth": 8, "height": 3, "radiation": 0.0 },
+    { "name": "corridor", "x": 8, "z": 0, "width": 8, "depth": 8, "height": 3, "radiation": 0.3 },
+    { "name": "taiga_edge", "x": 16, "z": 0, "width": 80, "depth": 32, "height": 12,
+      "radiation": 0.1, "exterior": true }
+  ],
+  "doors": [
+    { "roomA": "safe_room", "roomB": "corridor", "width": 2, "offset": 3 },
+    { "roomA": "corridor", "roomB": "taiga_edge", "width": 2, "offset": 3 }
+  ],
+  "interactables": [
+    { "type": "filter_station", "x": 6.4, "z": 6.2 },
+    { "type": "suit", "x": 6.2, "z": 2.2 },
+    { "type": "battery", "x": 11.0, "z": 4.0 }
+  ],
+  "warmth_sources": [
+    { "type": "fireplace", "x": 2.5, "z": 2.0, "radius": 3.0 }
+  ],
+  "foliage": [
+    { "type": "pine", "x": 23, "z": 8, "scale": 1.0 },
+    { "type": "pine", "x": 29, "z": 16, "scale": 1.2 },
+    { "type": "pine", "x": 35, "z": 5, "scale": 0.9 },
+    { "type": "pine", "x": 43, "z": 10, "scale": 1.1 },
+    { "type": "pine", "x": 51, "z": 17, "scale": 1.0 },
+    { "type": "pine", "x": 24, "z": 29, "scale": 1.2 },
+    { "type": "pine", "x": 38, "z": 29, "scale": 1.0 },
+    { "type": "pine", "x": 51, "z": 29, "scale": 1.1 },
+    { "type": "pine", "x": 61, "z": 7, "scale": 1.1 },
+    { "type": "pine", "x": 69, "z": 21, "scale": 1.0 },
+    { "type": "pine", "x": 78, "z": 6, "scale": 1.2 },
+    { "type": "pine", "x": 86, "z": 24, "scale": 0.9 },
+    { "type": "pine", "x": 93, "z": 11, "scale": 1.1 },
+    { "type": "bush", "x": 20, "z": 4, "scale": 1.0 },
+    { "type": "bush", "x": 21, "z": 10, "scale": 0.8 },
+    { "type": "bush", "x": 27, "z": 23, "scale": 1.2 },
+    { "type": "bush", "x": 34, "z": 15, "scale": 1.0 },
+    { "type": "bush", "x": 41, "z": 22, "scale": 1.1 },
+    { "type": "bush", "x": 47, "z": 27, "scale": 1.0 },
+    { "type": "bush", "x": 54, "z": 12, "scale": 0.9 },
+    { "type": "bush", "x": 34, "z": 29, "scale": 1.0 },
+    { "type": "bush", "x": 59, "z": 26, "scale": 1.1 },
+    { "type": "bush", "x": 67, "z": 10, "scale": 0.9 },
+    { "type": "bush", "x": 76, "z": 27, "scale": 1.0 },
+    { "type": "bush", "x": 84, "z": 14, "scale": 1.2 },
+    { "type": "bush", "x": 91, "z": 29, "scale": 0.9 }
+  ],
+  "spawn": { "x": 2, "z": 4 }
+}
